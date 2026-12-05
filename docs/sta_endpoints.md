@@ -1,6 +1,6 @@
 # Collection of STA-Endpoints
 
-Our enhanced STA-profile is currently used across several STA-endpoints. But please note that while several *Things* already show the enhanced properties, the endpoints also contain standard STA-Things from other workflows. 
+Our enhanced STA profile is currently used across several STA endpoints. But please note that while several *Things* already show the enhanced properties, the endpoints also contain standard STA Things from other workflows. 
 
 ```{list-table}
 :header-rows: 1
@@ -26,3 +26,5 @@ Our enhanced STA-profile is currently used across several STA-endpoints. But ple
 ```
 
 [^1]: Replace `http` with `https` if your browser does not redirect automatically.
+
+A central STA service registry maintained by the participating Helmholtz centers is available [here](https://codebase.helmholtz.cloud/datahub/configurations/sta-services/-/blob/main/services.json?ref_type=heads].
